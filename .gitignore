@@ -1,0 +1,16 @@
+# Raw UN Comtrade downloads (see README for how to re-download them)
+data/raw/
+data/raw_world/
+data/clean/india_hs30_exports_clean.csv
+data/clean/india_exports_merged_raw.csv
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# Editor / OS files
+.vscode/
+Thumbs.db
+desktop.ini
